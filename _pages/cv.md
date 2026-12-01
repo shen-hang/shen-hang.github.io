@@ -596,6 +596,7 @@ redirect_from:
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Communications Standards Magazine</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Intelligent Systems</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Consumer Electronics Magazine</li>
+  <li style="break-inside:avoid; margin-bottom:5px;">IEEE Design & Test Magazine</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Systems Journal</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Sensors Journal</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Communications Letters</li>
