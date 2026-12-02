@@ -81,6 +81,12 @@ redirect_from:
     <span style="font-weight:600;">基于Agentic AI的承压类特种设备检验方案生成模型</span>
     <div style="color:#666; font-size:13px; margin-top:2px;">企业横向项目 · 2026/11–2027/11 · <b style="color:#2c3e50;">负责人</b></div>
   </li>
+
+  <li style="padding-left:2px; margin-bottom:11px;">
+    <span style="font-weight:600;">特种设备安全管理知识图谱及事故致因推理模型测试</span>
+    <div style="color:#666; font-size:13px; margin-top:2px;">企业横向项目 · 2026/09–2026/11 · <b style="color:#2c3e50;">负责人</b></div>
+  </li>
+  
   <li style="padding-left:2px; margin-bottom:11px;">
     <span style="font-weight:600;">面向机器人平台的农作物生长监测AI模型研发</span>
     <div style="color:#666; font-size:13px; margin-top:2px;">2026/05–2026/09 · <b style="color:#2c3e50;">负责人</b></div>
@@ -244,7 +250,6 @@ redirect_from:
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Intelligent Systems</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Consumer Electronics Magazine</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Design & Test Magazine</li>
-  
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Systems Journal</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Sensors Journal</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Communications Letters</li>
