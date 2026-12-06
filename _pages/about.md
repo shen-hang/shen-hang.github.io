@@ -73,6 +73,7 @@ redirect_from:
 
 <p>Nov. 2026: 我们<b>密态网络安全</b>方向的论文<i>"Self-Training Mamba for Source-Free Offline and Online Adaptation in Encrypted Traffic Detection"</i> 被 <b><i>Computer Networks</i></b> (<b>CCF推荐B类国际期刊</b>) 录用为长文。<span style="border:1px solid #ccc; background-color:#fafafa; color:#666; font-style:italic; border-radius:4px; padding:1px 6px; font-size:12px;">new</span></p>
 
+<p>Nov. 2026: 沈航应邀担任 <b><i>International Conference on AI Infrastructure and Interconnect Technologies (AI³T 2026)</i></b> Program Committee (PC) member. <span style="border:1px solid #ccc; background-color:#fafafa; color:#666; font-style:italic; border-radius:4px; padding:1px 6px; font-size:12px;">new</span></p>
 
 <p>Nov. 2026: 企业横向项目 “特种设备<b>安全管理知识图谱</b>及<b>事故致因推理</b>模型测试” 通过结题验收。<span style="border:1px solid #ccc; background-color:#fafafa; color:#666; font-style:italic; border-radius:4px; padding:1px 6px; font-size:12px;">new</span></p>
 
