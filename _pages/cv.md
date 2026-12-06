@@ -561,6 +561,7 @@ redirect_from:
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Transactions on Services Computing (TSC)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Transactions on Knowledge and Data Engineering (TKDE)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</li>
+  <li style="break-inside:avoid; margin-bottom:5px;">IEEE Transactions on Multimedia (TMM)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Transactions on Wireless Communications (TWC)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Transactions on Communications (TCOM)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Transactions on Intelligent Transportation Systems (TITS)</li>
