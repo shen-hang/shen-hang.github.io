@@ -527,6 +527,7 @@ redirect_from:
   <li style="margin-bottom:5px;">IEEE Global Communications Conference (GLOBECOM 2026)</li>
   <li style="margin-bottom:5px;">IEEE International Symposium on Parallel and Distributed Processing with Applications (ISPA 2026)</li>
   <li style="margin-bottom:5px;">IEEE Canadian Conference on Electrical and Computer Engineering (CCECE 2026, 2027)</li>
+  <li style="margin-bottom:5px;">International Conference on AI Infrastructure and Interconnect Technologies (AI³T 2026)</li>
   <li style="margin-bottom:5px;">IEEE International Conference on High Performance Computing and Communications (HPCC) (2024, 2025)</li>
   <li style="margin-bottom:5px;">International Conference on Algorithms and Architectures for Parallel Processing (ICA3PP) (2025, 2026)</li>
   <li style="margin-bottom:5px;">Annual International Conference on Privacy, Security and Trust (PST) (2021)</li>
