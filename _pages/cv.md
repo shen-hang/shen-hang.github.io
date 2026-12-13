@@ -200,6 +200,14 @@ redirect_from:
       <i>IEEE Transactions on Computational Social Systems (TCSS)</i>, 2024, 11(5), pp. 6580–6591. 
       <a href="https://shen-hang.github.io/files/TCSS2024.pdf" style="color:#1E90FF; text-decoration:none; white-space:nowrap;">[Download]</a>
 </li>
+
+<li>
+      Tianjing Wang, Zekai Mao, <b>Hang Shen*</b>, and Guangwei Bai. 
+      STCPPO: Spatio-Temporal Compression-Driven Proximal Policy Optimization for Heterogeneous Video Collaborative Perception, 
+      <i>Journal of Visual Communication and Image Representation (JVCI)</i>, 2026, Accepted for publication.
+      <b>(CCF推荐C类国际期刊)</b> 
+    </li>
+
 <li style="padding-left:2px; margin-bottom:13px; line-height:1.58;">
 <b>Hang Shen</b>, Xiang Li, Yan Wang, Tianjing Wang* and Guangwei Bai. 
       <a href="https://link.springer.com/article/10.1007/s12083-025-01939-4" style="color:#2c3e50; text-decoration:none; font-weight:600;">
