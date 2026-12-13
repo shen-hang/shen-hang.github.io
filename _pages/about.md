@@ -32,11 +32,11 @@ redirect_from:
       </div>
 
       <div style="margin-bottom:5px;">
-        <b>支持：</b>团队指导，发放津贴，提供实习证明。
+        <b>支持：</b>团队指导，发放津贴，提供实习证明
       </div>
 
       <div style="margin-bottom:4px;">
-        <b>要求：</b>对开发感兴趣，有责任心，能稳定参与。
+        <b>要求：</b>对开发感兴趣，有责任心，能稳定参与
       </div>
 
       <div style="margin-top:4px;">
