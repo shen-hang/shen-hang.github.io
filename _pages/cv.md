@@ -599,6 +599,7 @@ redirect_from:
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Journal on Emerging and Selected Topics in Circuits and Systems (JETCAS)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Journal of Biomedical and Health Informatics (JBHI)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Internet of Things Journal</li>
+  <li style="break-inside:avoid; margin-bottom:5px;">IEEE Canadian Journal of Electrical and Computer Engineering (CJECE)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Network Magazine</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Communications Magazine</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Communications Standards Magazine</li>
