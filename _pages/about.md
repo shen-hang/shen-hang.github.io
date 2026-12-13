@@ -67,6 +67,8 @@ redirect_from:
 <h2 align="left" style="margin-bottom:8px; margin-top:0;">Recent Highlights</h2>
 <div style="background-color:#f9f9f9; border:1px solid #e5e5e5; border-radius:10px; padding:12px 18px; line-height:1.4; font-size:15px; margin-bottom:24px; box-shadow:0 1px 5px rgba(0,0,0,0.04);">
 
+<p>Dec. 2026: 我们<b>网联汽车视觉计算</b>方向的论文<i>"STCPPO: Spatio-Temporal Compression-Driven Proximal Policy Optimization for Heterogeneous Video Collaborative Perception"</i> 被 <b><i>Journal of Visual Communication and Image Representation</i></b> (<b>CCF推荐国际期刊</b>) 录用为长文。<span style="border:1px solid #ccc; background-color:#fafafa; color:#666; font-style:italic; border-radius:4px; padding:1px 6px; font-size:12px;">new</span></p>
+
 <p>Dec. 2026: 沈航应邀为<b>江苏省电机工程学会-第五届长三角电力材料与焊接学术交流会</b>做题为<b>“AI技术演化及其在电力设备安全中的应用”</b>的大会报告。<span style="border:1px solid #ccc; background-color:#fafafa; color:#666; font-style:italic; border-radius:4px; padding:1px 6px; font-size:12px;">new</span></p>
 
 <p>Nov. 2026: 我们<b>大小模型赋能网联汽车</b>方向的论文<i>"Large-Small Model Cooperative Threat Deception in Space-Air-Ground Integrated Vehicular Networks"</i> 被 <b><i>IEEE Transactions on Mobile Computing</i></b> (<b>CCF推荐A类国际期刊</b>) 录用为长文。<span style="border:1px solid #ccc; background-color:#fafafa; color:#666; font-style:italic; border-radius:4px; padding:1px 6px; font-size:12px;">new</span></p>
@@ -78,9 +80,6 @@ redirect_from:
 <p>Nov. 2026: 企业横向项目 “特种设备<b>安全管理知识图谱</b>及<b>事故致因推理</b>模型测试” 通过结题验收。<span style="border:1px solid #ccc; background-color:#fafafa; color:#666; font-style:italic; border-radius:4px; padding:1px 6px; font-size:12px;">new</span></p>
 
 <p>Oct. 2026: 企业横向项目 “基于<b>Agentic AI</b>的承压类特种设备检验方案生成模型” 获得立项。<span style="border:1px solid #ccc; background-color:#fafafa; color:#666; font-style:italic; border-radius:4px; padding:1px 6px; font-size:12px;">new</span></p>
-
-
-
 
 <p>Oct. 2026: 作为合作单位承担的江苏省市场监督管理局科技计划项目“基于大模型智能体的老旧高温承压特种设备健康诊断关键技术研究”获得立项。<span style="border:1px solid #ccc; background-color:#fafafa; color:#666; font-style:italic; border-radius:4px; padding:1px 6px; font-size:12px;">new</span></p>
 
