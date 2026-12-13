@@ -199,8 +199,17 @@ redirect_from:
   <a href="http://shen-hang.github.io/files/ETRIR_48_3_infographics_January_06_2025.pdf" style="color:#1E90FF; text-decoration:none;">[Infographic Design]</a> 
   <a href="http://shen-hang.github.io/files/ETRI2025.pdf" style="color:#1E90FF; text-decoration:none;">[Article Download]</a>
 </li>
+
+<li>
+      Tianjing Wang, Zekai Mao, <b>Hang Shen*</b>, and Guangwei Bai. 
+      STCPPO: Spatio-Temporal Compression-Driven Proximal Policy Optimization for Heterogeneous Video Collaborative Perception, 
+      <i>Journal of Visual Communication and Image Representation (JVCI)</i>, 2026, Accepted for publication.
+      <b>(CCF推荐C类国际期刊)</b> 
+    </li>
+
   </ol>
 </div>
+
 
 <!-- D. Blockchain, Privacy and Trust -->
 <div style="background-color:#f9f9f9; border-radius:10px; padding:16px 20px; line-height:1.45; font-size:15px; margin-bottom:14px;">
