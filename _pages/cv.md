@@ -552,6 +552,7 @@ redirect_from:
   <li style="break-inside:avoid; margin-bottom:5px;">ACM Transactions on Information Systems (TOIS)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">ACM Transactions on Internet Technology (TOIT)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">ACM Transactions on Knowledge Discovery from Data (TKDD)</li>
+  <li style="break-inside:avoid; margin-bottom:5px;">ACM Transactions on Sensor Networks submission (TOSN)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">ACM Transactions on Privacy and Security (TOPS)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">ACM Transactions on Embedded Computing Systems (TECS)</li>
   <li style="break-inside:avoid; margin-bottom:5px;">ACM Transactions on Autonomous and Adaptive Systems (TAAS)</li>
@@ -615,6 +616,7 @@ redirect_from:
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Design & Test Magazine</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Systems Journal</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Sensors Journal</li>
+  <li style="break-inside:avoid; margin-bottom:5px;">IEEE Geoscience and Remote Sensing Letters</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Communications Letters</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Wireless Communications Letters</li>
   <li style="break-inside:avoid; margin-bottom:5px;">IEEE Networking Letters</li>
