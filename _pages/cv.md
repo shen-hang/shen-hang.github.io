@@ -203,6 +203,7 @@ redirect_from:
 
 <li>
       Tianjing Wang, Zekai Mao, <b>Hang Shen*</b>, and Guangwei Bai. 
+            <a href="https://www.sciencedirect.com/science/article/pii/S1047320326003573 " style="color:#000; text-decoration:none;">
       STCPPO: Spatio-Temporal Compression-Driven Proximal Policy Optimization for Heterogeneous Video Collaborative Perception, 
       <i>Journal of Visual Communication and Image Representation (JVCI)</i>, 2026, Accepted for publication.
     </li>
