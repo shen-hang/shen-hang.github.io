@@ -119,6 +119,7 @@ redirect_from:
       <b>(CCF Rank-B)</b>
 <a href="https://shen-hang.github.io/files/TITS2025.pdf" style="color:#1E90FF; text-decoration:none; white-space:nowrap;">[Download]</a>
 </li>
+
 <li>
       Qi Liu, <b>Hang Shen*</b>, Tianjing Wang, and Guangwei Bai. 
       <a href="https://www.sciencedirect.com/science/article/pii/S1389128626009497" style="color:#000; text-decoration:none;">
@@ -136,6 +137,7 @@ redirect_from:
       <b>(CCF Rank-B)</b>
 <a href="https://shen-hang.github.io/files/IDNet.pdf" style="color:#1E90FF; text-decoration:none; white-space:nowrap;">[Download]</a>
 </li>
+
 <li style="padding-left:2px; margin-bottom:13px; line-height:1.58;">
 <b>Hang Shen</b>, Guangwei Bai*, Yujia Hu, and Tianjing Wang. 
       <a href="https://www.sciencedirect.com/science/article/pii/S138376211830451X" style="color:#2c3e50; text-decoration:none; font-weight:600;">
@@ -205,7 +207,7 @@ redirect_from:
       Tianjing Wang, Zekai Mao, <b>Hang Shen*</b>, and Guangwei Bai. 
       <a href="https://www.sciencedirect.com/science/article/pii/S1047320326003573" style="color:#000; text-decoration:none;">
       STCPPO: Spatio-Temporal Compression-Driven Proximal Policy Optimization for Heterogeneous Video Collaborative Perception</a>, 
-      <i>Journal of Visual Communication and Image Representation (JVCI)</i>, 2026, Accepted for publication.
+      <i>Journal of Visual Communication and Image Representation (JVCI)</i>, 2026, Vol. 123, no. 105062. <a href="http://shen-hang.github.io/files/JVCI2027.pdf" style="color:#1E90FF; text-decoration:none;">[Download]</a>.
     </li>
 
 <li style="padding-left:2px; margin-bottom:13px; line-height:1.58;">
@@ -215,6 +217,7 @@ redirect_from:
       <i>Peer-to-Peer Networking and Applications</i>, 2025, Vol. 18, article number 113, pp. 1–20.
       <a href="https://shen-hang.github.io/files/PPNA2025.pdf" style="color:#1E90FF; text-decoration:none; white-space:nowrap;">[Download]</a>
 </li>
+
 <li style="padding-left:2px; margin-bottom:13px; line-height:1.58;">
       Fang Li, <b>Hang Shen*</b>, Jieai Mai, Tianjing Wang, Yuanfei Dai, and Xiaodong Miao. 
       <a href="https://link.springer.com/article/10.1007/s12083-023-01595-6" style="color:#2c3e50; text-decoration:none; font-weight:600;">
